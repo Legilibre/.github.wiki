@@ -1,3 +1,17 @@
+# Taille de la base LEGI
+
+ext4 : 15 Go  
+XFS : 9 Go
+
+XFS possède des [Shortform Directories](http://xfs.org/docs/xfsdocs-xml-dev/XFS_Filesystem_Structure/tmp/en-US/html/Directories.html#Shortform_Directories) qui permettent de stocker les petits répertoires directement dans leur inode. Les 6 Go supplémentaires correspondent donc aux 1 537 949 blocs de 4 Ko créés par ext4 pour chacun des sous-répertoires.
+
+# Nombre d’inodes
+
+ext4 : 65 000 inodes/Go  
+XFS : 1 000 000 inodes/Go
+
+Un inode est utilisé par fichier et par répertoire lors de la décompression de la base LEGI. Il faut donc que la partition dans laquelle est stockée la base possède au minimum 1 624 783 + 1 537 949 = 3 162 732 inodes. Or le nombre d’inodes varie selon les systèmes de fichiers et les options de formatage. Pour visualiser le nombre d’inodes de vos partitions il suffit d’utiliser la commande `df -ih`.
+
 # Performances
 
 Avant chaque test effectuer la commande :
