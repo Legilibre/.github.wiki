@@ -26,3 +26,5 @@ Test effectués sur un serveur Xeon 8 cœurs 3,7 GHz doté de 16 Go de RAM et d�
 | find legi -type d \| wc -l | 3'06" | 0'56" | 3,3 |
 | find . -name "*.xml" \| wc -l | 2'54" | 0'51" | 3,4 |
 | tar xzf Freemium_legi_global.tar.gz | 2'26" | 1'18" | 1,9 |
+
+[Article d'origine](http://fgallaire.flext.net/base-legi-et-systeme-de-fichiers-ext4-vs-xfs/)
