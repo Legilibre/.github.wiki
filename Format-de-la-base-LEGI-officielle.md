@@ -6,7 +6,7 @@ Une archive globale de LEGI contient plus d'1,5 millions de petits fichiers XML 
 
 La base LEGI est découpée en 4 parties : `code_en_vigueur`, `code_non_vigueur`, `TNC_en_vigueur`, et `TNC_non_vigueur`. Elle a 4 types de fichiers : `article`, `section_ta`, `texte_struct`, et `texte_version`.
 
-Le chemin de chaque fichier contient deux identifiants: le premier niveau est un `cid` qui regroupe les éléments d'un texte, et le deuxième est un `id` qui correspond à une version d'un élément du texte.
+Le chemin de chaque fichier contient deux identifiants: le premier est un `cid` qui correspond à une ou plusieurs versions d'un texte, et le deuxième est un `id` qui correspond à une version d'un élément du texte.
 
 Pour être utilisable sur des systèmes de fichiers basiques LEGI transforme les identifiants en arborescence profonde de sous-dossiers : `LEGIABCD123456789012` devient `LEGI/ABCD/12/34/56/78/90/LEGIABCD123456789012`.
 
@@ -31,7 +31,7 @@ Les fichiers XML de la base LEGI ont des [DTD](https://en.wikipedia.org/wiki/Doc
 
 Toute base de données a besoin de [clés primaires](https://fr.wikipedia.org/wiki/Cl%C3%A9_primaire), malheureusement celles de LEGI sont un peu faibles.
 
-Un texte peut avoir plusieurs `cid`, plusieurs [NOR](https://fr.wikipedia.org/wiki/Syst%C3%A8me_NOR), et plusieurs `titrefull`s. La base LEGI n'a aucun identifiant qui regroupe toutes les versions d'un texte.
+Un texte peut avoir plusieurs `cid`, plusieurs [NOR](https://fr.wikipedia.org/wiki/Syst%C3%A8me_NOR), et plusieurs `titrefull`. La base LEGI n'a aucun identifiant qui regroupe toutes les versions d'un texte.
 
 De plus un NOR peut pointer vers plusieurs textes.
 
@@ -47,4 +47,4 @@ La clé d'une version d'un texte est `(cid, date)`. C'est d'ailleurs ce qu'on re
 
 ## Conclusion
 
-Si vous voulez faire quelque chose avec les lois françaises, utilisez [legi.py](https://github.com/Legilibre/legi.py) pour convertir les données officielles en base de données SQLite propre. 😉
+Si vous voulez faire quelque chose avec les lois françaises, utilisez [legi.py](https://github.com/Legilibre/legi.py) pour convertir les données officielles en une base de données SQLite propre. 😉
