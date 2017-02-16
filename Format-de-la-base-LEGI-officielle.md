@@ -21,7 +21,7 @@ legi/global/code_et_TNC_en_vigueur/TNC_en_vigueur/JORF/TEXT/00/00/30/43/10/JORFT
 
 (Dans le cas des archives journalières ils sont en plus préfixés par la date et l'heure de l'archive, par exemple `20160126-202105/`.)
 
-Cette arborescence ne permet pas de garantir que les identifiants sont uniques, et en pratique certains fichiers sont en effet présents plus d'une fois dans la base.
+Cette arborescence ne permet pas de garantir que les identifiants sont globalement uniques, et en pratique certains fichiers sont en effet présents plus d'une fois dans la base.
 
 ## Structure des fichiers
 
@@ -44,3 +44,7 @@ Cependant un `cid` ne semble jamais regrouper plusieurs textes différents.
 Un texte n'a pas forcément de `num`, mais quand il en a un le tuple `(nature, num)` est une clé primaire sauf pour `nature='DECISION'`.
 
 La clé d'une version d'un texte est `(cid, date)`. C'est d'ailleurs ce qu'on retrouve dans les URLs legifrance, par exemple <https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000030829276&dateTexte=20150531>. Le champ `id` d'un texte ne versionne que les métadonnées de celui-ci (par exemple son titre), pas chaque version du contenu du texte.
+
+## Conclusion
+
+Si vous voulez faire quelque chose avec les lois françaises, utilisez [legi.py](https://github.com/Legilibre/legi.py) pour convertir les données officielles en base de données SQLite propre. 😉
