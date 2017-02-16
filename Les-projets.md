@@ -2,7 +2,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Auteur | Seb35 | Changaco | SedLex | eraviart (Etalab) | Steeve |
 | Origine des données | LEGI | LEGI | LEGI | LEGI | Légifrance puis LEGI |
-| Production | Dépôts Git | Test des données | Plugin WordPress | Dépôts Git | Dépôt Git |
+| Production | Dépôts Git | [Listes d'anomalies](http://anomalies.legilibre.fr/) | Plugin WordPress | Dépôts Git | Dépôt Git |
 | Langage | Python | Python | PHP | Julia | Go |
 | SGBD | SQLite (Peewee) | SQLite | MySQL | - | - |
 | Licence | WTFPL | CC0 | GPL | MIT | GPL |
