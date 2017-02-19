@@ -7,7 +7,7 @@ XFS possède des [Shortform Directories](http://xfs.org/docs/xfsdocs-xml-dev/XFS
 
 # Nombre d’inodes
 
-ext4 : 65 000 inodes/Go  
+ext4 : 65 000 inodes/Go -> partition de 50 Go minimum pour stocker la base LEGI
 XFS : 1 000 000 inodes/Go
 
 Un inode est utilisé par fichier et par répertoire lors de la décompression de la base LEGI. Il faut donc que la partition dans laquelle est stockée la base possède au minimum 1 624 783 + 1 537 949 = 3 162 732 inodes. Or le nombre d’inodes varie selon les systèmes de fichiers et les options de formatage. Pour visualiser le nombre d’inodes de vos partitions il suffit d’utiliser la commande `df -ih`.
