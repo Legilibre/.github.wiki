@@ -96,5 +96,5 @@ Liens Légifrance : https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=
 ----
 
 Articles manquants (?) :
-* [``](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006074069 Code de l’action sociale et des familles - rangement ok mais erreur lors de la 1ère version Git
-* [``](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006074075 Code de l’urbanisme - rangement ok mais erreur lors de la 1ère version Git
+* LEGITEXT000006074069 Code de l’action sociale et des familles - rangement ok mais erreur lors de la 1ère version Git
+* LEGITEXT000006074075 Code de l’urbanisme - rangement ok mais erreur lors de la 1ère version Git
