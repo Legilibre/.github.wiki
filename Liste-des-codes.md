@@ -1,3 +1,17 @@
+Cette page présente quelques exemples de textes qui peuvent servir d’exemples. La référence donnée est le CID (parfois différent de l’ID).
+
+Liens Légifrance : https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=
+
+Constitutions :
+* JORFTEXT000000571356 Constitution du 4 octobre 1958
+* JORFTEXT000000868390 Constitution du 27 octobre 1946 du 27 octobre 1946
+* LEGITEXT000006071195 Constitution du 4 novembre 1848
+
+Quelques lois :
+* JORFTEXT000000886460 Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés
+* JORFTEXT000000338793 Loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen.
+
+Codes (liste exhaustive) :
 * LEGITEXT000006074069 Code de l’action sociale et des familles
 * LEGITEXT000006075116 Code de l’artisanat
 * LEGITEXT000006073984 Code des assurances
@@ -72,6 +86,8 @@
 * LEGITEXT000006074075 Code de l’urbanisme
 * LEGITEXT000006070667 Code de la voirie routière
 
-Articles manquants :
+----
+
+Articles manquants (?) :
 * LEGITEXT000006074069 Code de l’action sociale et des familles - rangement ok mais erreur lors de la 1ère version Git
 * LEGITEXT000006074075 Code de l’urbanisme - rangement ok mais erreur lors de la 1ère version Git
