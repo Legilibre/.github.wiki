@@ -4,18 +4,18 @@ Liens Légifrance : https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=
 
 ### Constitutions
 
-* [`JORFTEXT000000571356`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000571356) Constitution du 4 octobre 1958
+* [`JORFTEXT000000571356`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000571356) Constitution du 4 octobre 1958 ([sur Assemblee-Citoyenne, version plein texte](https://github.com/Assemblee-Citoyenne/constitution-francaise-4-octobre-1958), [sur Assemblee-Citoyenne, version articles](https://github.com/Assemblee-Citoyenne/constitution-francaise-4-octobre-1958/tree/fichiers))
 * [`JORFTEXT000000868390`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000868390) Constitution du 27 octobre 1946 du 27 octobre 1946
 * [`LEGITEXT000006071195`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006071195) Constitution du 4 novembre 1848
 
 ### Quelques lois
 
 * [`JORFTEXT000000886460`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000886460) Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés
-* [`JORFTEXT000000338793`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000338793) Loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen.
+* [`JORFTEXT000000338793`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000000338793) Loi n° 77-729 du 7 juillet 1977 relative à l'élection des représentants au Parlement européen. ([sur Légilibre, version articles](https://github.com/Legilibre/loi_77-729), [sur Légilibre, version plein texte](https://github.com/Legilibre/loi_77-729/tree/unique), [sur Assemblee-Citoyenne, avec quelques projections d’amendements](https://github.com/Assemblee-Citoyenne/proposition-14-44/commits/projet-de-loi/14-0044))
 
 ### Quelques autres textes
 
-* [`JORFTEXT000030375775`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000030375775) Arrêté du 10 mars 2015 portant organisation de la direction générale de la sécurité extérieure
+* [`JORFTEXT000030375775`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000030375775) Arrêté du 10 mars 2015 portant organisation de la direction générale de la sécurité extérieure ([sur Légilibre, plein texte](https://github.com/Legilibre/arrete_du_10_mars_2015))
 
 ### Codes (liste exhaustive)
 
@@ -41,7 +41,7 @@ Liens Légifrance : https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=
 * [`LEGITEXT000006071191`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006071191) Code de l’éducation
 * [`LEGITEXT000006070239`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070239) Code électoral
 * [`LEGITEXT000023983208`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000023983208) Code de l’énergie
-* [`LEGITEXT000006070158`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070158) Code de l’entrée et du séjour des étrangers et du droit d’asile
+* [`LEGITEXT000006070158`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070158) Code de l’entrée et du séjour des étrangers et du droit d’asile ([chez tianyikillua, version plein texte](https://github.com/tianyikillua/ceseda), [chez tianyikillua, version HTML](http://www.litianyi.me/ceseda/))
 * [`LEGITEXT000006074220`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006074220) Code de l’environnement
 * [`LEGITEXT000006074224`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006074224) Code de l’expropriation pour cause d’utilité publique
 * [`LEGITEXT000006072637`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006072637) Code de la famille et de l’aide sociale
@@ -53,7 +53,7 @@ Liens Légifrance : https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=
 * [`LEGITEXT000006069569`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006069569) Code général des impôts, annexe 2
 * [`LEGITEXT000006069574`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006069574) Code général des impôts, annexe 3
 * [`LEGITEXT000006069576`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006069576) Code général des impôts, annexe 4
-* [`LEGITEXT000006070666`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070666) Code des instruments monétaires et des médailles
+* [`LEGITEXT000006070666`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070666) Code des instruments monétaires et des médailles ([sur Légilibre, version articles](https://github.com/Legilibre/CIMM-articles))
 * [`LEGITEXT000006070249`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070249) Code des juridictions financières
 * [`LEGITEXT000006070933`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006070933) Code de justice administrative
 * [`LEGITEXT000006071360`](https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=LEGITEXT000006071360) Code de justice militaire (nouveau)
