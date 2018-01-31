@@ -1,4 +1,4 @@
-La base LEGI est mise à disposition sous forme d'archives `.tar.gz` sur `ftp://legi:open1234@ftp2.journal-officiel.gouv.fr/`. Une nouvelle archive incrémentale est ajoutée à la fin de chaque jour ouvré, et une ou deux fois par an la grosse archive de base est remplacée par une nouvelle.
+La base LEGI est mise à disposition sous forme d'archives `.tar.gz` sur `ftp://echanges.dila.gouv.fr/LEGI/`. Une nouvelle archive incrémentale est ajoutée à la fin de chaque jour ouvré, et une ou deux fois par an la grosse archive de base est remplacée par une nouvelle.
 
 Une archive globale de LEGI contient plus d'1,5 millions de petits fichiers XML répartis dans un nombre similaire de répertoires. Si vous souhaitez extraire tout ça nous vous conseillons de créer une partition XFS dédiée, d'au moins 10Go. Pour en savoir plus lisez [[ext4 vs XFS|ext4-vs-XFS]].
 
