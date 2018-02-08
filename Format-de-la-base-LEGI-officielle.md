@@ -25,7 +25,7 @@ Cette arborescence ne permet pas de garantir que les identifiants sont globaleme
 
 ## Structure des fichiers
 
-Les fichiers XML de la base LEGI ont des [DTD](https://en.wikipedia.org/wiki/Document_type_definition) qui décrivent leurs structures. Vous pouvez les trouver dans le dossier `DTD LEGI FREEMIUM` du serveur FTP.
+Les fichiers XML de la base LEGI ont des [DTD](https://en.wikipedia.org/wiki/Document_type_definition) qui décrivent leurs structures. Vous pouvez les trouver dans le dossier `ftp://echanges.dila.gouv.fr/DTD_LEGIFRANCE/`.
 
 ## Clés primaires
 
